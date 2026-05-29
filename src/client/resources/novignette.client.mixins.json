@@ -3,7 +3,7 @@
 	"package": "com.nephelas.novignette.client.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"ExampleClientMixin"
+		"VignetteMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -3,27 +3,23 @@
 	"id": "novignette",
 	"version": "${version}",
 	"name": "NoVignette",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Removes the vignette effect from the game",
 	"authors": [
-		"Me!"
+		"Nephelas"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/NoVignette",
+		"sources": "https://github.com/Nephelas/NoVignette"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/novignette/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.nephelas.novignette.NoVignette"
-		],
 		"client": [
 			"com.nephelas.novignette.client.NoVignetteClient"
 		]
 	},
 	"mixins": [
-		"novignette.mixins.json",
 		{
 			"config": "novignette.client.mixins.json",
 			"environment": "client"
@@ -32,7 +28,6 @@
 	"depends": {
 		"fabricloader": ">=0.19.2",
 		"minecraft": "~26.1.2",
-		"java": ">=25",
-		"fabric-api": "*"
+		"java": ">=25"
 	}
 }
